@@ -1,0 +1,22 @@
+{
+  "name": "sistema-monitoreo-sensores-iot",
+  "version": "1.0.0",
+  "description": "Sistema backend para monitoreo de sensores IoT en planta industrial",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "iot",
+    "sensors",
+    "monitoring",
+    "express",
+    "nodejs"
+  ],
+  "author": "Julián Szwarcman",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
